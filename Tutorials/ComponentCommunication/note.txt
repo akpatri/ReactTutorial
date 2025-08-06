@@ -1,0 +1,18 @@
+whenever a rendering hook run on  parent , parent with entire child hierarchy re-run(re-render)
+
+state update
+1.parent to child
+useState
+useReducer
+2. child to parent
+using "updater-function-object" provided by parent through provider or prop-drilling.... here i will impliment this
+3. one Componet to other(any hierarchy)
+using redux //event based
+
+data communication can be from
+1. parent to child
+PropDrilling
+Using provider
+2.child to  parent
+parent provide function object to child,child call the function providing data to update parent
+

@@ -1,0 +1,6 @@
+slice:define initail state, case reducers there and export reducers, actions
+store: add reducers exported by slice
+
+at component:
+useDispatch(action(payload)): to update the reducer state by dispaction action
+useSelector: to access the current state of a reducer and re-render if the subscribed state changes

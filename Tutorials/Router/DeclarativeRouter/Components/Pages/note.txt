@@ -1,0 +1,2 @@
+A page provide data to layout and render them in correct arrangement
+or directly render them

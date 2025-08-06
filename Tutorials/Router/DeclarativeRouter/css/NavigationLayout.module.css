@@ -1,0 +1,9 @@
+/* 
+Naming convention: ComponentName.module.css
+this file export an object to select its selectors.
+
+*/
+
+.main{  /* cocnverted to  _main_eowuj_1 and only be accessed by exported object from any component */
+    background-color: blanchedalmond
+}

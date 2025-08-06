@@ -1,0 +1,22 @@
+Hook are ts(not tsx) function that contain business logic and other hooks, return value but not view
+Hooks are used at topl-level statment(not inside any other block) in a component-functionor inside other hooks
+
+lifecycle of a hook bound to nearest outer component-function
+
+we have discussed the fallowing hooks
+useState()
+useEffect()
+useReducer()
+useContext()
+useSelect()
+useDispatch()
+useActionState()
+useMemo //related to  state
+useDeferredValue
+useTransition //execute a function(Transaction) at the end of rendering, if a new rendering occurs, current-function(transaction) execution discarded
+
+we are going to discuss:
+useRef //store a value in reference that dont update in state chanage
+useId //provide unique id
+
+useOptimistic // optimistically update ui

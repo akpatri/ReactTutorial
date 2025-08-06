@@ -1,0 +1,1 @@
+Layout is the structure that arrange the  child component in specific order
